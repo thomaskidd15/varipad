@@ -1,0 +1,14 @@
+# KiCad lock files
+~*.lck
+
+# KiCad local settings
+*.kicad_prl
+
+# KiCad backups
+*-backups/
+
+# KiCad history
+.history/
+
+# macOS
+.DS_Store
